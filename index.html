@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Document</title>
+</head>
+
+<body>
+   <section class="posts py-20 px-20">
+    <div class="container mx-auto space-y-5 ">
+        <div class="flex flex-col gap-4 sm:flex-row">
+            <label class="flex-1">
+                <span class="mb-1 block text-sm font-medium text-slate-700">Search posts</span>
+                <input
+                    id="post-search"
+                    type="search"
+                    placeholder="Search...."
+                    class="w-full rounded-lg border border-slate-300 px-4 py-2 text-slate-900 outline-none focus:border-sky-500 focus:ring-2 focus:ring-sky-100"
+                >
+            </label>
+
+            <label class="sm:w-64">
+                <span class="mb-1 block text-sm font-medium text-slate-700">Filter by tag</span>
+                <select
+                    id="tag-filter"
+                    class="w-full rounded-lg border border-slate-300 bg-white px-4 py-2 text-slate-900 outline-none focus:border-sky-500 focus:ring-2 focus:ring-sky-100"
+                >
+                    <option value="">All tags</option>
+                </select>
+            </label>
+        </div>
+        <p id="post-results" class="text-sm text-slate-500" aria-live="polite"></p>
+        <div id="posts-list"></div>
+    </div>
+   </section>
+    <script type="module" src="./scripts/main.js"></script>
+</body>
+
+</html>
